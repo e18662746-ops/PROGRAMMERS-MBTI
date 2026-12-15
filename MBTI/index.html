@@ -1,0 +1,296 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>사라진 찹쌀떡</title>
+<meta name="claude:search" content="황금 찹쌀떡이 사라진 사건을 16개의 선택으로 해결하는 성격 유형 테스트. 끝나면 16가지 찹쌀떡 중 하나가 결과로 나온다. MBTI 형식의 스토리 테스트.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Gowun+Dodum&display=swap">
+<style>
+/* layout: full-height night storybook. scene art on top, narrator dialogue below */
+:root{--bg:#120f26;--card:#1f1a3a;--fg:#f3eefc;--muted:#aba3c8;--line:#453b6e;--accent:#f2c45a;--on:#2b1d00;--soft:#33285a;--paper:#f7eedb;--ink:#3a2a1e;--seal:#a8323e;color-scheme:dark;
+--display:'Gowun Batang','Apple SD Gothic Neo',serif;--body:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+body{background:var(--bg);color:var(--fg);font:17px/1.75 var(--body);word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:30rem;margin:0 auto;padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.4;text-wrap:balance;margin:0}
+h1{font-size:2rem;text-align:center}h2{font-size:1.15rem}
+p{margin:0}
+.stack{display:flex;flex-direction:column;gap:14px}
+.center{text-align:center}.muted{color:var(--muted);font-size:.88rem}.gold{color:var(--accent)}
+.scene{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
+.talk{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:26px 18px 18px;margin-top:10px;cursor:pointer;min-height:6.5rem}
+.who{position:absolute;top:-14px;left:14px;background:var(--accent);color:var(--on);font:700 .85rem/1 var(--display);padding:7px 12px;border-radius:99px}
+.ghost{visibility:hidden}
+.after{animation:up .4s both}
+@keyframes up{from{opacity:.2;transform:translateY(8px)}}
+.float{animation:float 3.5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+.vanish{animation:vanish 1.6s .5s forwards;transform-origin:180px 165px}
+@keyframes vanish{to{opacity:0;transform:scale(1.5)}}
+.twinkle{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
+button,input{font:inherit;color:inherit;word-break:keep-all}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,.talk:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.choice{display:flex;gap:12px;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+@media (hover:hover){.choice:hover{border-color:var(--accent);background:var(--soft)}}
+.choice b{color:var(--accent);font-family:var(--display)}
+.primary{background:var(--accent);color:var(--on);border:0;border-radius:99px;padding:14px 24px;font:700 1.05rem var(--display)}
+.plain{background:none;border:0;color:var(--muted);text-decoration:underline;align-self:center;padding:8px}
+input{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;text-align:center}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.dots{display:grid;grid-template-columns:repeat(16,1fr);gap:4px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--line)}
+.dots i.done{background:var(--accent)}
+.dots i.now{background:var(--fg)}
+.note{background:var(--paper);color:var(--ink);border-radius:8px 18px 18px 8px;border-left:10px solid var(--seal);padding:22px 18px}
+.note .seal{align-self:center;border:2px solid var(--seal);color:var(--seal);border-radius:8px;padding:2px 12px;font-family:var(--display);transform:rotate(-4deg)}
+.mochi{width:150px;height:118px;margin:8px auto;border-radius:50% 50% 46% 46%/60% 60% 40% 40%;background:var(--flavor);position:relative;box-shadow:inset -10px -14px 0 rgba(0,0,0,.12),0 10px 18px rgba(0,0,0,.18)}
+.mochi::before{content:"";position:absolute;left:28px;top:16px;width:34px;height:18px;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(-24deg)}
+.mochi::after{content:"• ᴗ •";position:absolute;inset:52px 0 auto;text-align:center;font-size:1.4rem;color:var(--face)}
+.axis{display:grid;grid-template-columns:4.2rem 1fr 4.2rem;gap:10px;align-items:center;font-size:.9rem;font-variant-numeric:tabular-nums}
+.axis span:last-child{text-align:right}
+.bar{height:12px;border-radius:9px;background:#d8cbb0;display:flex;overflow:hidden}
+.bar i{background:var(--seal)}
+.say{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.say b{background:var(--accent);color:var(--on);font:700 .8rem/1 var(--display);padding:6px 10px;border-radius:99px}
+.say p{background:var(--card);border:1.5px solid var(--line);border-radius:4px 16px 16px 16px;padding:12px 16px}
+.lines>*{animation:up .5s both}
+@media (prefers-reduced-motion:reduce){.lines>*{animation:none}}
+.clue{border:1.5px dashed var(--accent);border-radius:14px;padding:14px 16px}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pick .choice{flex-direction:column;gap:0;align-items:center;text-align:center}
+details{border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+summary{cursor:pointer;color:var(--muted)}
+.dlg{display:block;width:100%;text-align:left;position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px 18px 32px;margin-top:10px;min-height:9rem}
+.dlg .who{position:absolute}
+.dlg small{position:absolute;right:16px;bottom:8px;color:var(--accent);font-size:.8rem}
+.dlg span.txt{display:block;animation:up .3s}
+.morph{animation:morph 2.6s ease-in both}
+@keyframes morph{0%,35%{background:#f2c45a;transform:scale(.85)}70%{transform:scale(1.12)}}
+.face{width:92px;height:150px}
+.dlg{display:flex;align-items:center;gap:12px}
+.ava{flex:none;width:52px;height:90px}
+.dlg .txt{flex:1;min-width:0}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+.cc{padding:8px;text-align:center;font-size:.88rem;line-height:1.5}
+.cc summary{list-style:none;color:inherit}
+.cc summary::-webkit-details-marker{display:none}
+.cc svg,.clue svg{display:block;width:100%;height:auto}
+.clue{text-align:center}
+.clue svg{max-width:240px;margin:8px auto}
+</style>
+<main id="app" class="stack" aria-live="polite"></main>
+<script>
+const DATA = {"intro": ["아주 오래전부터, 달콤하고 평화로운 찹쌀떡 마을에는 특별한 전통이 하나 있었다. 바로 매년 12월 18일에 ‘찹쌀떡 축제’가 열리는 것이다.", "축제가 열리기 전날 밤이면, 찹쌀떡 요정이 마을을 찾아와 잠든 마을 사람들의 집 앞 우편함에 작은 찹쌀떡 하나씩을 넣어 두고 사라진다. 그런데 그중 단 한 사람에게는 평범한 찹쌀떡이 아닌 특별한 황금 찹쌀떡을 선물한다.", "황금 찹쌀떡은 세상에서 단 하나뿐인 신비한 떡으로, 손에 쥔 사람의 진짜 성격과 본성에 따라 맛과 향이 달라지는 특별한 힘을 가지고 있다. 그래서 마을 사람들은 매년 누가 황금 찹쌀떡의 주인공이 될지 기대하며 축제를 기다려 왔다.", "드디어 축제 당일 아침, 마을 전체가 축제 준비로 분주해졌다. 사람들은 올해의 황금 찹쌀떡 주인공이 누구일지 이야기하며 설레는 마음으로 축제를 즐길 준비를 하고 있었다.", "그런데 그때, 믿을 수 없는 일이 벌어졌다. 황금 찹쌀떡이 감쪽같이 사라진 것이다! 마을은 순식간에 혼란에 빠졌고, 축제는 중단될 위기에 처했다. 마을 사람들은 서로를 의심하기 시작했지만, 누구도 범인이 누구인지 알 수 없었다.", "마침 축제를 즐기기 위해 마을에 머물고 있던 당신과 다른 관광객들. 사건을 해결할 사람이 필요했던 마을 사람들은 마지막 희망을 걸고 여러분에게 도움을 요청한다.", "과연 황금 찹쌀떡은 어디로 사라진 걸까? 마을 곳곳에 남겨진 단서를 모으고, 수상한 마을 사람들의 이야기를 들어 보자. 황금 찹쌀떡의 행방은 당신의 손에 달렸다!"], "chapters": ["사건의 시작", "새벽에 마주친 주민들", "오래된 축제의 기록", "마지막으로 모인 단서", "사건 조사 수첩", "최종 선택 – 범인은 누구일까?"], "questions": [{"title": "촌장의 부탁", "lines": [["", "호두 촌장은 책상 위에 마을 지도를 펼쳤다. 지도에는 주민들의 집과 빵집, 꽃집, 마을 광장이 표시되어 있었다."], ["호두 촌장", "우선 마을 주민들에게 무슨 일이 있었는지 물어보는 게 좋겠군. 내가 몇몇 주민을 소개해 주겠네."], ["호두 촌장", "아, 그리고 혹시 조사를 하다가 이상한 점을 발견하면 꼭 기록해 두게나. 작은 흔적도 나중에는 중요한 자료가 될 수 있으니까!"], ["", "촌장실 밖에서는 주민들이 축제 준비를 하느라 분주하게 움직이고 있었다."], ["", "어떻게 조사를 시작할까?"]], "choices": ["밖으로 나가 축제 준비를 하는 주민들에게 먼저 말을 걸어본다.", "촌장이 준 지도를 살펴보며 마을의 구조와 주요 장소부터 확인한다."], "a": "E", "b": "I", "pt": 20, "after": [], "clue": null}, {"title": "딸기의 우체통", "lines": [["", "마을 광장으로 향하던 중, 당신은 딸기의 집 앞에 놓인 작은 우체통을 발견했다."], ["", "우체통에는 귀여운 딸기 장식이 달려 있었다. 그런데 가까이 다가가 보니 우체통 아래쪽에 작은 금빛 가루가 흩어져 있었다. 우체통 문도 살짝 열려 있었다."], ["호두 촌장", "어라? 저건 딸기의 우체통이군. 평소에는 우체통을 아주 깔끔하게 관리하는 아이라네."], ["호두 촌장", "그런데 오늘은 문도 열려 있고 주변도 조금 어수선하구먼. 혹시 무슨 일이 있었던 걸까?"], ["", "당신은 우체통 주변을 살펴보기 시작했다."], ["", "무엇을 확인할까?"]], "choices": ["우체통 안쪽과 주변에 남은 가루의 모양과 위치를 자세히 살펴본다.", "우체통 주변과 딸기의 집 앞을 함께 살펴보며 어떤 일이 있었는지 알아본다."], "a": "S", "b": "N", "pt": 20, "after": [], "clue": {"no": "01", "text": "딸기의 우체통 주변에서 발견된 작은 금빛 가루와 열린 우체통 문."}}, {"title": "빵집 주인 호빵", "lines": [["", "마을 광장 근처에는 고소한 빵 냄새가 풍기는 작은 빵집이 있었다."], ["", "빵집 주인 호빵은 축제에 판매할 빵을 굽느라 정신이 없었다."], ["호빵", "어라? 처음 보는 얼굴인데! 축제를 구경하러 온 손님인가?"], ["", "당신이 황금 찹쌀떡이 사라진 일을 설명하자 호빵의 표정이 조금 어두워졌다."], ["호빵", "아, 그 일 말이지…… 사실 나도 어젯밤부터 마음이 영 편하지 않았어. 새벽에 조금 이상한 일이 있었거든."], ["", "호빵은 이야기를 이어가려다 잠시 말을 멈췄다."], ["", "어떻게 대화를 이어갈까?"]], "choices": ["\"무슨 일이 있었는지 천천히 말해 주세요. 걱정하지 않으셔도 돼요.\"", "\"새벽에 어떤 일이 있었나요? 기억나는 장면부터 이야기해 주세요.\""], "a": "F", "b": "T", "pt": 20, "after": [["호빵", "사실 새벽에 빵을 굽다가 창밖으로 누군가 골목을 지나가는 걸 봤어. 어두워서 얼굴은 못 봤지만 말이야."]], "clue": null}, {"title": "빵집 뒤편의 골목", "lines": [["", "호빵의 말을 듣고 빵집 뒤편으로 향했다."], ["", "골목은 생각보다 좁았다. 한쪽에는 장작이 쌓여 있었고, 다른 쪽에는 작은 나무 울타리가 길게 이어져 있었다."], ["", "그때 울타리 끝에 무언가 걸려 있는 것이 보였다."], ["호빵", "어? 저건 아까는 못 봤는데…… 혹시 사건과 관련이 있는 걸까?"], ["", "어떻게 살펴볼까?"]], "choices": ["골목 입구부터 울타리 주변까지 차례대로 살펴본다.", "눈에 띄는 물건을 먼저 확인하고, 그 주변을 따라가 본다."], "a": "J", "b": "P", "pt": 20, "after": [], "clue": {"no": "02", "text": "빵집 뒤편 울타리에서 발견한 보라색 실 조각."}}, {"title": "골목에 남은 흔적", "lines": [["", "보라색 실 조각을 발견한 뒤, 당신은 골목 바닥에도 무언가 남아 있다는 사실을 알아차렸다."], ["", "눈 위에는 작은 발자국이 이어져 있었고, 그 주변에는 희미한 금빛 가루가 흩어져 있었다."], ["호빵", "이런 흔적까지 있었네! 난 빵 굽느라 바빠서 미처 보지 못했어."], ["", "당신은 바닥에 남은 흔적을 자세히 살펴보기 시작했다."]], "choices": ["발자국의 크기와 간격, 방향을 확인하고 주변의 가루도 살펴본다.", "발자국이 어디에서 시작해 어디로 이어지는지 전체적인 흐름을 살펴본다."], "a": "S", "b": "N", "pt": 40, "after": [], "clue": {"no": "03", "text": "골목에 남아 있는 발자국과 금빛 가루의 흔적."}}, {"title": "우체부 구름", "lines": [["", "빵집을 나서자 우체부 구름이 우편물을 정리하며 골목을 지나가고 있었다."], ["구름", "안녕하세요. 처음 뵙는 분이네요. 혹시 축제에 오신 건가요?"], ["", "당신이 황금 찹쌀떡 사건에 관해 묻자 구름은 잠시 생각에 잠겼다."], ["구름", "아, 그 일이라면…… 새벽에 골목 근처에서 조금 이상한 모습을 본 것 같기도 해요."], ["", "어떻게 할까?"]], "choices": ["구름에게 다가가 그날 새벽에 있었던 일을 자세히 물어본다.", "구름이 이야기를 이어갈 수 있도록 잠시 기다리며 주변을 둘러본다."], "a": "E", "b": "I", "pt": 20, "after": [["구름", "정확히 누군지는 모르겠지만, 누군가 작은 꾸러미를 들고 서둘러 골목을 빠져나가는 모습을 봤어요."]], "clue": null}, {"title": "구름이 가리킨 장소", "lines": [["", "구름은 자신이 목격한 장소를 손가락으로 가리켰다."], ["구름", "저기 보이는 골목이에요. 그때는 어두워서 자세히 보지 못했지만, 평소와는 다른 분위기였어요."], ["", "당신은 구름이 알려준 장소로 향했다."]], "choices": ["구름이 알려준 장소를 먼저 확인하고, 목격한 방향을 따라 주변을 조사한다.", "골목 주변의 다른 장소들도 살펴보다가 눈에 띄는 흔적을 발견하면 따라가 본다."], "a": "J", "b": "P", "pt": 20, "after": [], "clue": {"no": "04", "text": "새벽에 작은 꾸러미를 든 토끼를 보았다는 구름의 증언."}}, {"title": "호빵의 추가 증언", "lines": [["", "다시 빵집에 들르자 호빵이 갓 구운 빵을 정리하고 있었다."], ["호빵", "아! 아까 그 이야기 말인데, 한 가지 더 생각났어."], ["호빵", "골목을 지나가던 토끼가 목에 무언가를 두르고 있었던 것 같아. 색깔은 잘 기억나지 않지만……."], ["", "호빵은 기억을 떠올리려는 듯 눈을 가늘게 떴다."]], "choices": ["\"괜찮아요. 너무 애쓰지 않아도 돼요. 천천히 생각해 보세요.\"", "\"혹시 목에 두른 물건의 길이나 모양은 기억나나요?\""], "a": "F", "b": "T", "pt": 20, "after": [["호빵", "음…… 길게 늘어지는 천 같은 것이었던 것 같아. 정확하지는 않지만!"]], "clue": null}, {"title": "기록 보관소", "lines": [["", "호두 촌장은 오래된 축제 기록을 확인해 보면 도움이 될 것이라고 말했다."], ["", "마을 기록 보관소에는 수년간의 축제 사진과 행사 일정, 주민들의 축제 준비 기록이 보관되어 있었다."], ["호두 촌장", "축제가 오래된 행사인 만큼 이곳에는 다양한 기록이 남아 있지. 혹시 그날 밤 마을에서 무슨 일이 있었는지 알 수 있는 자료가 있을지도 모르겠군."], ["", "기록 보관소에 들어서자 관리인이 반갑게 인사했다."], ["관리인", "어서 오세요! 어떤 기록을 찾으시나요?"]], "choices": ["관리인에게 축제 전날 밤 마을에서 있었던 일을 물어본다.", "서가를 둘러보며 당시의 축제 기록을 직접 찾아본다."], "a": "E", "b": "I", "pt": 40, "after": [["", "조사를 통해 오래된 축제 사진과 행사 준비 기록을 살펴보았다."]], "clue": {"no": "05", "text": "축제 전날 밤 마을 광장과 골목 주변의 상황을 보여주는 오래된 행사 기록."}}, {"title": "먹구와의 대화", "lines": [["", "기록 보관소를 나와 마을을 둘러보던 중 먹구를 만났다."], ["", "먹구는 마을 외곽의 작은 집 앞에서 조용히 차를 마시고 있었다."], ["먹구", "무슨 일이죠? 저에게 볼일이라도 있나요?"], ["", "당신이 황금 찹쌀떡 사건을 조사하고 있다고 말하자 먹구는 고개를 끄덕였다."], ["먹구", "그런 일이 있었군요. 마을이 아침부터 시끄럽더니……."], ["", "어떤 이야기를 나눌까?"]], "choices": ["\"축제 준비는 잘되고 있나요? 요즘 마을 분위기는 어떤가요?\"", "\"사건이 발생한 날 새벽에는 어디에서 무엇을 하고 계셨나요?\""], "a": "F", "b": "T", "pt": 20, "after": [["먹구", "저는 평소처럼 집에 있었어요. 축제가 시작되면 마을이 조금 시끄러워질 테니, 그전에 쉬고 있었죠."]], "clue": null}, {"title": "오래된 우체통", "lines": [["", "먹구와 대화를 마치고 마을 입구를 둘러보던 중 오래된 우체통 하나를 발견했다."], ["", "우체통은 다른 것보다 조금 낡아 있었고, 문이 제대로 닫히지 않은 상태였다."], ["호두 촌장", "이 우체통은 오래전부터 마을 입구에 있던 것이라네. 혹시 안에 무언가 남아 있을지도 모르겠군."]], "choices": ["우체통 안쪽과 바닥을 살펴보며 작은 종이나 부스러기가 있는지 확인한다.", "주변의 다른 우체통과 비교해 이 우체통에서만 나타나는 특징을 찾아본다."], "a": "S", "b": "N", "pt": 20, "after": [], "clue": {"no": "06", "text": "우체통 안쪽에서 발견한 일반 찹쌀떡 포장지 조각."}}, {"title": "라벤더의 발명품", "lines": [["", "호두 촌장의 소개로 발명가 라벤더의 연구실을 찾아갔다."], ["", "연구실에는 크고 작은 기계들이 놓여 있었고, 한쪽 책상에는 반짝이는 작은 탐지 장치가 있었다."], ["라벤더", "어서 와! 황금 찹쌀떡이 사라졌다는 이야기는 들었어."], ["라벤더", "사실 나도 그 일을 돕고 싶어서 특별한 발명품을 만들고 있었거든. 이건 황금 찹쌀떡에 남아 있는 마법 가루를 감지하는 장치야!"], ["", "라벤더는 탐지 장치를 책상 위에 올려놓았다."], ["라벤더", "다만 아직 완벽하지는 않아. 사용법을 잘 알아야 해!"]], "choices": ["라벤더에게 사용법을 차근차근 설명해 달라고 부탁한다.", "탐지 장치를 직접 작동해 보면서 반응을 확인한다."], "a": "J", "b": "P", "pt": 20, "after": [["라벤더", "좋아! 그럼 이제 이 장치로 마을 곳곳을 살펴보자. 어디에서 반응이 나타날지 나도 궁금해!"]], "clue": null}, {"title": "반응하는 탐지 장치", "lines": [["", "탐지 장치를 작동시키자 작은 바늘이 움직이기 시작했다."], ["라벤더", "어? 잠깐만! 이쪽에서 반응이 나타나고 있어!"], ["", "장치는 마을 광장 쪽으로 움직이다가 골목 입구에서 잠시 멈췄다."], ["라벤더", "이상하네. 이곳에 마법 가루가 남아 있었나 봐. 조금 더 확인해 보자!"]], "choices": ["라벤더와 함께 장치의 반응을 살펴보며 어디에서 신호가 나타나는지 확인한다.", "잠시 장치를 바라보며 신호가 바뀌는 모습을 혼자 관찰한다."], "a": "E", "b": "I", "pt": 20, "after": [], "clue": {"no": "07", "text": "마을 골목을 따라 이어지는 금빛 마법 가루의 흔적."}}, {"title": "갈림길에서", "lines": [["", "탐지 장치를 따라가자 길이 두 갈래로 나뉘었다."], ["", "한쪽은 마을 광장으로 이어졌고, 다른 쪽은 주민들이 사는 외곽 주택가로 이어졌다."], ["라벤더", "신호가 두 방향 모두에서 조금씩 나타나고 있어. 어느 쪽을 먼저 확인할까?"]], "choices": ["지금까지의 탐지 결과를 확인하고, 신호가 강했던 곳부터 순서대로 조사한다.", "장치가 반응하는 방향을 따라가며 예상하지 못한 장소도 자유롭게 확인한다."], "a": "J", "b": "P", "pt": 40, "after": [], "clue": {"no": "08", "text": "여러 갈래의 길에서 확인된 금빛 마법 가루의 탐지 결과."}}, {"title": "딸기의 이야기", "lines": [["", "조사를 마치고 마을 광장으로 돌아가던 중 딸기가 당신을 불러 세웠다."], ["딸기", "저기…… 혹시 황금 찹쌀떡 사건을 조사하고 계신가요?"], ["딸기", "사실 저도 그날 새벽에 조금 이상한 소리를 들었던 것 같아요."], ["", "딸기는 잠시 생각에 잠겼다."], ["딸기", "축제 전날 밤이었어요. 잠이 오지 않아서 창문을 열어 두었는데, 밖에서 무언가 움직이는 소리가 들렸거든요."], ["딸기", "그런데 너무 어두워서 정확히 무엇이었는지는 보지 못했어요."]], "choices": ["\"그때 많이 놀라셨겠어요. 기억나는 만큼만 천천히 말씀해 주세요.\"", "\"혹시 소리가 들린 방향이나 소리의 특징을 조금 더 기억하시나요?\""], "a": "F", "b": "T", "pt": 40, "after": [["딸기", "음…… 우체통이 있는 쪽에서 들렸던 것 같아요. 바스락거리는 소리였는데, 정확히 어떤 소리였는지는 모르겠어요."]], "clue": {"no": "09", "text": "축제 전날 밤 우체통 근처에서 바스락거리는 소리를 들었다는 딸기의 증언."}}, {"title": "마지막 흔적", "lines": [["", "라벤더의 탐지 장치가 마지막으로 강하게 반응한 곳에 도착했다."], ["", "그곳은 마을 외곽의 조용한 주택가였다."], ["라벤더", "이상해…… 장치가 지금까지 중 가장 강하게 반응하고 있어."], ["라벤더", "아직 정확한 이유는 모르겠지만, 이 주변에 황금 찹쌀떡의 마법 가루가 남아 있는 건 확실해!"], ["", "당신은 마지막 흔적을 확인하기 시작했다."]], "choices": ["주변에 남은 가루의 위치와 양을 확인하고 탐지 결과를 기록한다.", "주변의 집과 골목을 함께 살펴보며 탐지 장치가 반응하는 이유를 생각해 본다."], "a": "S", "b": "N", "pt": 20, "after": [], "clue": {"no": "10", "text": "마을 외곽에서 발견된 금빛 마법 가루의 탐지 기록."}}], "book": [{"no": "01", "title": "딸기의 우체통", "text": "우체통 주변의 작은 금빛 가루와 열린 문."}, {"no": "02", "title": "보라색 실 조각", "text": "빵집 뒤편 울타리에서 발견한 실 조각."}, {"no": "03", "title": "골목의 발자국", "text": "눈 위에 남겨진 작은 발자국과 금빛 가루."}, {"no": "04", "title": "구름의 목격담", "text": "새벽에 작은 꾸러미를 든 토끼를 보았다는 증언."}, {"no": "05", "title": "축제 기록", "text": "축제 전날 밤 마을 광장과 골목의 상황을 보여주는 기록."}, {"no": "06", "title": "찹쌀떡 포장지", "text": "오래된 우체통 안쪽에서 발견한 포장지 조각."}, {"no": "07", "title": "마법 가루의 흔적", "text": "마을 골목을 따라 이어지는 금빛 가루."}, {"no": "08", "title": "탐지 기록", "text": "여러 갈래 길에서 확인한 마법 가루의 반응."}, {"no": "09", "title": "딸기의 증언", "text": "우체통 근처에서 바스락거리는 소리를 들었다는 이야기."}, {"no": "10", "title": "마지막 탐지 기록", "text": "마을 외곽에서 확인된 금빛 마법 가루의 반응."}], "final": [["", "모든 조사를 마친 당신은 호두 촌장에게 돌아왔다."], ["호두 촌장", "정말 수고 많았네! 자네 덕분에 마을 곳곳에 남아 있던 흔적을 찾을 수 있었어."], ["라벤더", "탐지 장치의 결과도 모두 정리했어! 지금까지 발견한 단서들을 다시 살펴보면 좋겠어."], ["", "호두 촌장은 여섯 주민의 사진을 책상 위에 펼쳐 놓았다."], ["호두 촌장", "이제 마지막으로 자네의 판단을 믿어 보겠네."], ["호두 촌장", "누구의 말이 맞는지, 어떤 흔적이 중요한지는 자네가 직접 판단하면 되네."], ["호두 촌장", "황금 찹쌀떡을 가져간 주민은 과연 누구일까?"]], "suspects": [{"name": "호두", "role": "마을 촌장"}, {"name": "구름", "role": "우체부"}, {"name": "호빵", "role": "빵집 주인"}, {"name": "먹구", "role": "마을 주민"}, {"name": "라벤더", "role": "발명가"}, {"name": "딸기", "role": "마을 주민"}], "results": {"INTJ": {"name": "포도 찹쌀떡", "desc": "포도의 진한 보라색은 차분하고 신비로운 분위기를 지니고 있다. 깊이 생각하고 미래를 계획하며 전략적으로 행동하는 INTJ의 특징을 포도의 이미지와 연결하였다."}, "INTP": {"name": "레몬 찹쌀떡", "desc": "레몬은 새콤하고 독특한 맛이 특징이다. 호기심이 많고 새로운 지식을 탐구하며 독창적인 생각을 즐기는 INTP의 개성을 레몬의 독특한 맛으로 표현하였다."}, "ENTJ": {"name": "초콜릿 찹쌀떡", "desc": "진하고 깊은 초콜릿 맛은 강렬하고 당당한 이미지를 연상시킨다. 자신감이 넘치고 목표를 향해 적극적으로 나아가며 사람들을 이끄는 ENTJ의 특징을 초콜릿으로 표현하였다."}, "ENTP": {"name": "민트초코 찹쌀떡", "desc": "민트초코는 독특한 맛과 개성으로 자신만의 매력을 지닌다. 기존의 틀에 얽매이지 않고 새로운 아이디어를 제시하며 재치 있는 대화를 즐기는 ENTP의 특징을 민트초코에 담았다."}, "INFJ": {"name": "딸기우유 찹쌀떡", "desc": "딸기우유의 부드럽고 따뜻한 이미지는 다른 사람의 마음을 세심하게 살피는 INFJ의 특징과 잘 어울린다. 섬세한 관찰력과 깊은 통찰력으로 주변 사람들을 이해하고 배려하는 모습을 딸기우유로 표현하였다."}, "INFP": {"name": "블루베리 찹쌀떡", "desc": "블루베리의 은은한 보라색은 몽환적이고 감성적인 분위기를 연상시킨다. 풍부한 상상력과 자신만의 가치관을 중요하게 생각하는 INFP의 개성을 블루베리의 색과 이미지로 표현하였다."}, "ENFJ": {"name": "복숭아 찹쌀떡", "desc": "복숭아의 달콤하고 친근한 이미지는 사람들과 어울리는 것을 좋아하는 ENFJ의 특징과 잘 어울린다. 주변 사람들에게 긍정적인 영향을 주고 따뜻하게 이끄는 모습을 복숭아로 표현하였다."}, "ENFP": {"name": "망고 찹쌀떡", "desc": "망고의 밝고 상큼한 색깔은 활발하고 긍정적인 분위기를 연상시킨다. 새로운 경험을 즐기고 자유로운 생각을 펼치는 ENFP의 에너지 넘치는 모습을 망고로 표현하였다."}, "ISTJ": {"name": "흑임자 찹쌀떡", "desc": "흑임자의 차분하고 단정한 색감은 신중하고 꼼꼼한 ISTJ의 특징과 잘 어울린다. 원칙과 정확성을 중요하게 여기며 맡은 일을 책임감 있게 수행하는 모습을 흑임자로 표현하였다."}, "ISFJ": {"name": "밤 찹쌀떡", "desc": "밤은 포근하고 익숙한 맛으로 편안한 느낌을 준다. 주변 사람들을 세심하게 챙기고 묵묵히 자신의 역할을 수행하는 ISFJ의 따뜻하고 성실한 모습을 밤으로 표현하였다."}, "ESTJ": {"name": "말차 찹쌀떡", "desc": "말차의 선명하고 깔끔한 녹색은 체계적이고 단정한 이미지를 연상시킨다. 일을 효율적으로 정리하고 목표를 향해 책임감 있게 나아가는 ESTJ의 특징을 말차로 표현하였다."}, "ESFJ": {"name": "꿀버터 찹쌀떡", "desc": "꿀버터의 달콤하고 부드러운 맛은 누구에게나 친근하게 다가가는 느낌을 준다. 사람들과 어울리는 것을 좋아하고 주변의 조화로운 분위기를 중요하게 생각하는 ESFJ의 특징을 꿀버터로 표현하였다."}, "ISTP": {"name": "쿠앤크 찹쌀떡", "desc": "쿠앤크는 흰색과 검은색이 조화를 이루는 독특한 디저트이다. 상황을 객관적으로 분석하고 실용적인 해결 방법을 찾는 ISTP의 침착하고 논리적인 모습을 쿠앤크로 표현하였다."}, "ISFP": {"name": "코코넛 찹쌀떡", "desc": "코코넛의 부드럽고 자연스러운 이미지는 자신만의 취향과 감성을 중요하게 생각하는 ISFP의 특징과 잘 어울린다. 자유롭고 개성 있는 모습을 코코넛으로 표현하였다."}, "ESTP": {"name": "블루요거트 찹쌀떡", "desc": "블루요거트의 상큼하고 시원한 맛은 활기차고 도전적인 분위기를 연상시킨다. 직접 경험하고 행동하는 것을 즐기며 새로운 상황에도 적극적으로 뛰어드는 ESTP의 특징을 블루요거트로 표현하였다."}, "ESFP": {"name": "수박 찹쌀떡", "desc": "수박의 밝은 색깔과 시원하고 달콤한 맛은 여름 축제처럼 활기찬 분위기를 지닌다. 유쾌하고 사교적이며 사람들과 즐거운 시간을 보내는 것을 좋아하는 ESFP의 모습을 수박으로 표현하였다."}}};
+const AXES=[['E','I','외향','내향'],['S','N','감각','직관'],['T','F','사고','감정'],['J','P','판단','인식']];
+const COLORS={INTJ:'#7b55a6',INTP:'#f2d94e',ENTJ:'#6b4030',ENTP:'#8fd9bf',INFJ:'#f7b6c4',INFP:'#6673b8',ENFJ:'#ffb58f',ENFP:'#ffc23d',ISTJ:'#57545a',ISFJ:'#c89458',ESTJ:'#8fae55',ESFJ:'#f0c56a',ISTP:'#d9d6d2',ISFP:'#f4efe4',ESTP:'#7cc4ea',ESFP:'#f46a72'};
+const DARKFACE=['INTP','ENTP','INFJ','ENFJ','ENFP','ESFJ','ISTP','ISFP','ESTP'];
+const stars=[[30,30],[80,62],[130,24],[210,48],[250,20],[335,96],[40,100],[180,80]].map(([x,y],i)=>`<circle class="twinkle" style="animation-delay:${i*.3}s" cx="${x}" cy="${y}" r="1.8" fill="#fff"/>`).join('');
+const tree=(x,y,s,c='#1d3a3f')=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-4" y="30" width="8" height="24" fill="#2b1f2e"/><path d="M0-40 28 6H14L34 36H-34L-14 6H-28Z" fill="${c}"/></g>`;
+const mochi=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="44" fill="#f2c45a" opacity=".18"/><ellipse cy="4" rx="30" ry="23" fill="#f2c45a"/><ellipse cx="-11" cy="-6" rx="8" ry="4" fill="#fff" opacity=".7"/></g>`;
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const P=(d,f,s,w=4)=>`<path d="${d}" fill="${f||'none'}"${s?` stroke="${s}" stroke-width="${w}" stroke-linecap="round"`:''}/>`;
+const oval=(x,y,rx,ry,f,r=0)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${f}" transform="rotate(${r} ${x} ${y})"/>`;
+const ears=(fur,len,top,kind)=>[-1,1].map(s=>{const x=s*8,cy=top-len+5;
+  if(s===1&&kind==='fold')return oval(x,top-6,6,11,fur)+oval(x+8,top-13,6,10,fur,70)+oval(x+8,top-13,2.5,6,'#f4a9b8',70);
+  if(s===1&&kind==='droop')return oval(x+13,top+8,6.5,len,fur,-40)+oval(x+13,top+9,2.5,len-7,'#f4a9b8',-40);
+  return oval(x,cy,6,len,fur,s*7)+oval(x,cy,2.5,len-6,'#f4a9b8',s*7)}).join('');
+const face=(eye,blush=4)=>C(-7,-2,2.6,eye)+C(7,-2,2.6,eye)+oval(0,4,2.4,1.8,'#e06c86')+P('M-4 8q2 3 4 0q2 3 4 0','',eye,1.3)+oval(-12,6,blush,blush*.6,'rgba(244,130,150,.55)')+oval(12,6,blush,blush*.6,'rgba(244,130,150,.55)');
+const star=(x,y)=>P(`M${x} ${y-7}l2 5h5l-4 3 2 6-5-4-5 4 2-6-4-3h5Z`,'#f2c45a');
+const CHAR={
+ '호두':()=>{const f='#c9a27a';return ears(f,19,-17,'fold')+oval(0,35,27,25,f)+P('M-22 22Q-26 46-18 56H18Q26 46 22 22L8 17 0 34-8 17Z','#27386b')+oval(0,0,23,20,f)+face('#3a2a1e')+P('M-1 7q-8-4-14 2q8 5 14-1q6 6 14 1q-6-6-14-2Z','#fff')+P('M-15-2a8 8 0 1 0 16 0a8 8 0 1 0-16 0M-1-2h2M-1-2a8 8 0 1 0 16 0a8 8 0 1 0-16 0','','#d9a62e',1.6)+P('M0 21l-10-5v11ZM0 21l10-5v11Z','#a8323e')+C(0,21,2.5,'#7a1f29')},
+ '구름':()=>{const f='#a9d8f2';return ears(f,27,-19)+oval(0,38,15,28,f)+oval(0,0,18,20,f)+face('#24435c')+oval(0,-17,19,8,'#f2c430')+R(-14,-28,28,12,'#f2c430',5)+R(-20,-16,40,4,'#c99a12',2)+P('M-13 20 17 50','','#7a5233',4)+R(9,46,20,18,'#8a5a2c',4)+P('M9 52h20','','#5c3b1e',2)},
+ '호빵':()=>{const f='#dfae72';return ears(f,17,-22)+oval(0,37,24,20,f)+P('M-15 24H15L19 54H-19Z','#9fe0c8')+P('M-15 24-8 17M15 24 8 17','','#9fe0c8',3)+oval(0,0,23,19,f)+face('#3a2a1e',6)+R(-13,-28,26,12,'#fff',2)+oval(-8,-30,9,8,'#fff')+oval(8,-30,9,8,'#fff')+oval(0,-35,10,9,'#fff')},
+ '먹구':()=>{const f='#6d6a75';return ears(f,26,-19,'droop')+oval(0,38,15,28,f)+oval(0,0,18,20,f)+face('#16141c',3)+P('M-16 17Q0 26 16 17L17 25Q0 34-17 25Z','#8b4fc4')+P('M7 26l11 2-3 24-11-3Z','#8b4fc4')+P('M-14 22 -22 46','','#5c3b1e',2.5)+R(-30,44,17,14,'#9a6b45',4)+C(-21.5,49,1.8,'#f2c45a')},
+ '라벤더':()=>{const f='#cdb4ee';return ears(f,19,-16)+oval(0,34,17,18,f)+P('M-13 26Q0 20 13 26L16 48H-16Z','#6b4fa0')+oval(0,2,19,17,f)+face('#35245a')+P('M-19-11h38','','#4a3f66',3)+C(-8,-13,6.5,'#8fd3e8')+C(8,-13,6.5,'#8fd3e8')+P('M-14.5-13a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0M1.5-13a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0','','#c9922f',2)+star(19,-19)+star(0,33)+P('M17 36V27M14 24q3 5 6 0','','#c5cbd8',2.5)+R(9,36,18,15,'#8a5a2c',3)+R(9,36,18,5,'#5c3b1e',2)},
+ '딸기':()=>{const f='#ffcbd8';return ears(f,20,-18)+oval(0,37,21,20,f)+P('M-16 24H16L22 54H-22Z','#e8697a')+[-12,0,12].map(x=>oval(x,26,8,4,'#4c9a55',x*2)).join('')+oval(0,0,22,19,f)+face('#4a2530',6)+P('M7-22q9-6 17 2q-2 12-10 14q-9-5-7-16Z','#d9324a')+P('M9-21l7-5 1 5 7 0-6 5Z','#4c9a55')+C(13,-14,1,'#ffe9a0')+C(18,-12,1,'#ffe9a0')+C(15,-9,1,'#ffe9a0')}
+};
+const BYCOLOR={'#7a5233':'호두','#5a6fa8':'구름','#d99a4e':'호빵','#4a3f66':'먹구','#9a7ac4':'라벤더','#e8697a':'딸기'};
+const portrait=(name,cls)=>CHAR[name]?`<svg class="${cls}" viewBox="-36 -64 72 132" aria-hidden="true">${CHAR[name]()}</svg>`:'';
+const plain=(x,y,c)=>[-7,7].map(d=>`<g transform="rotate(${d} ${x+d} ${y})"><ellipse cx="${x+d}" cy="${y-20}" rx="5" ry="15" fill="#f6f1ff"/><ellipse cx="${x+d}" cy="${y-20}" rx="2" ry="10" fill="#f4a9b8"/></g>`).join('')+P(`M${x-18} ${y+52}Q${x-18} ${y+10} ${x} ${y+10}T${x+18} ${y+52}Z`,c)+C(x,y,13,'#f6f1ff')+C(x-4,y-1,2,'#2b2340')+C(x+4,y-1,2,'#2b2340')+C(x,y+4,2,'#e58a9e');
+const person=(x,y,c)=>BYCOLOR[c]?`<g transform="translate(${x} ${y}) scale(.9)">${CHAR[BYCOLOR[c]]()}</g>`:plain(x,y,c);
+const lamp=(x,y)=>C(x,y,18,'rgba(255,217,138,.25)')+R(x-6,y-8,12,16,'#ffd98a',5);
+const sky=(a,b)=>R(0,0,360,220,a)+P('M0 150Q90 120 180 148T360 140V220H0Z',b);
+
+const snow=[[40,60],[95,110],[150,40],[215,90],[260,30],[330,120],[20,140],[190,135]].map(([x,y],i)=>`<circle class="twinkle" style="animation-delay:${i*.4}s" cx="${x}" cy="${y}" r="2.5" fill="#fff"/>`).join('');
+const day=sky('#9fc9ea','#eef4fb')+C(300,45,24,'#ffe9a0')+C(70,45,16,'#fff')+C(92,50,20,'#fff')+C(114,46,14,'#fff');
+const dusk=sky('#f29a76','#cdbfd8')+C(290,105,30,'#ffd27a');
+const night=sky('#1b1f4a','#aab4d8')+C(296,50,27,'#fff3c4')+stars;
+const room=(w,f)=>R(0,0,360,220,w)+R(0,160,360,60,f);
+const paper=(x,y,w,h)=>R(x,y,w,h,'#f7eedb',4)+[1,2,3].map(i=>P(`M${x+10} ${y+i*h/4}h${w-20}`,'','#a58b6a',2)).join('');
+const house=(x,y,w,c,roof)=>P(`M${x-10} ${y}L${x+w/2} ${y-38} ${x+w+10} ${y}Z`,roof)+R(x,y,w,62,c)+R(x+10,y+16,20,20,'#ffd98a',3)+R(x+w-30,y+22,18,40,'#6a4636');
+const post=(x,y,c)=>R(x-4,y,8,55,'#6a4636')+R(x-26,y-34,52,38,c,12)+R(x-14,y-22,28,5,'#2b2340');
+const gold=(pts)=>pts.map(([x,y])=>C(x,y,3,'#f2c45a')).join('');
+const prints=[[90,205],[122,190],[150,192],[178,176],[208,178],[236,162],[266,164]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="8" ry="5" fill="#8fa0bd"/>`).join('');
+const fence=[30,62,94,126,158,190,222,254,286,318].map(x=>R(x,135,12,55,'#b9854c',3)).join('')+R(24,150,312,8,'#8a5a2c');
+const detector=(x,y)=>R(x-34,y-26,68,52,'#8fa0bd',12)+C(x,y,17,'#fff')+P(`M${x} ${y}l10-10`,'','#a8323e')+P(`M${x-20} ${y-26}l-8-18`,'','#4a3f66')+C(x-28,y-46,5,'#f2c45a');
+const books=[40,75,110].map((y,r)=>[...Array(9)].map((_,i)=>R(30+i*15,y-(i+r)%3*3,12,28+(i+r)%3*3,['#a8485c','#5a6fa8','#6b9a6a','#c9922f'][(i+r)%4],2)).join('')+R(24,y+28,148,6,'#4c3a33')).join('');
+const BG=[
+ room('#d9b98c','#8a6240')+R(40,30,90,70,'#9fc9ea',6)+P('M85 30v70M40 65h90','','#7a5233',5)+person(255,88,'#7a5233')+R(70,140,220,16,'#7a5233',4)+paper(130,116,100,34),
+ day+house(30,128,80,'#f4dcc0','#d9566a')+post(235,140,'#e8697a')+C(235,104,9,'#d9324a')+gold([[210,200],[222,206],[240,198],[252,208],[230,212]]),
+ day+house(60,118,150,'#f4dcc0','#a8623c')+R(105,128,66,22,'#fff',4)+`<ellipse cx="138" cy="139" rx="20" ry="8" fill="#d99a4e"/>`+person(270,135,'#d99a4e')+P('M95 80q-10-16 4-28M120 76q10-16-2-30','','#fff'),
+ dusk+fence+R(30,185,60,12,'#6a4636',5)+R(36,173,60,12,'#8a5a2c',5)+P('M286 140q18 12 4 30','','#8b4fc4',5),
+ sky('#c8d6ea','#f4f8fd')+tree(40,120,1)+tree(325,120,1.1)+prints+gold([[110,188],[165,200],[195,165],[250,178],[225,152]])+snow,
+ day+house(20,128,70,'#e8d0e0','#5a6fa8')+person(210,128,'#5a6fa8')+paper(232,150,42,30)+paper(262,170,42,30),
+ dusk+R(0,60,95,160,'#6a5270')+R(265,60,95,160,'#6a5270')+P('M110 220 165 130h30L250 220Z','#eef4fb')+person(75,150,'#5a6fa8')+P('M95 168l45-18','','#f3d2b3',7),
+ room('#e8cfa8','#a4774f')+R(20,45,130,8,'#7a5233')+[40,80,120].map(x=>`<ellipse cx="${x}" cy="36" rx="17" ry="10" fill="#d99a4e"/>`).join('')+R(190,130,140,50,'#7a5233',5)+[215,260,305].map(x=>`<ellipse cx="${x}" cy="124" rx="18" ry="10" fill="#d99a4e"/>`).join('')+person(110,112,'#d99a4e'),
+ room('#5c4438','#2f2028')+books+person(255,100,'#6b9a6a')+R(205,152,130,14,'#7a5233',3)+lamp(310,132),
+ day+house(40,120,100,'#c9c4d8','#4a3f66')+person(235,125,'#4a3f66')+R(195,160,110,10,'#7a5233',3)+R(248,146,16,14,'#fff',3)+P('M256 140q-8-10 2-18','','#fff',3),
+ night+tree(45,135,1.1)+tree(315,135,1.2)+post(180,140,'#8a6a5a')+P('M206 106l18 6v30l-18-2Z','#6a4a3c')+snow,
+ room('#2f3a58','#1d2338')+R(40,140,280,16,'#7a5233',4)+detector(180,112)+C(75,60,22,'#8fa0bd')+C(75,60,8,'#2f3a58')+C(290,75,16,'#c9922f')+C(290,75,6,'#2f3a58')+person(80,92,'#9a7ac4'),
+ dusk+house(20,110,75,'#f4dcc0','#a8485c')+house(262,110,75,'#e8d0e0','#5a6fa8')+detector(180,155)+gold([[120,205],[150,195],[200,200],[235,185],[260,170]])+P('M225 130q14 14 0 32M240 118q28 28 0 56','','#f2c45a'),
+ night+P('M140 220 170 160 40 112 62 106 182 140 300 106 322 112 198 162 222 220Z','#eef4fb')+tree(182,85,.9)+gold([[110,135],[82,123],[250,135],[282,122]])+detector(180,188),
+ night+house(30,120,90,'#4a3f66','#2f2850')+person(225,125,'#e8697a')+lamp(280,120)+snow,
+ night+house(15,118,70,'#4a3f66','#2f2850')+house(120,130,70,'#5a4a70','#3a2f5a')+house(268,118,70,'#4a3f66','#2f2850')+detector(225,178)+gold([[190,200],[200,170],[262,196],[250,210],[215,142],[180,185]])
+];
+const DESK=room('#d9b98c','#8a6240')+R(30,105,300,80,'#7a5233',8)+['#7a5233','#5a6fa8','#d99a4e','#4a3f66','#9a7ac4','#e8697a'].map((c,i)=>R(45+i*47,115,40,55,'#f7eedb',3)+`<g transform="translate(${65+i*47} 133) translate(0 2) scale(.66)">${person(0,0,c)}</g>`).join('');
+const FAIRY=night+house(20,130,70,'#4a3f66','#2f2850')+post(150,145,'#e8697a')+post(290,145,'#5a6fa8')+C(215,80,26,'rgba(242,196,90,.3)')+`<g class="float"><ellipse cx="200" cy="72" rx="16" ry="9" fill="#dff3ff" transform="rotate(30 200 72)"/><ellipse cx="232" cy="72" rx="16" ry="9" fill="#dff3ff" transform="rotate(-30 232 72)"/>${person(216,68,'#f4a9b8')}</g>`+snow;
+const VILLAGE=day+house(30,128,80,'#f4dcc0','#d9566a')+house(245,128,80,'#e8d0e0','#5a6fa8')+P('M20 40Q180 90 340 40','','#7a5233',2)+[70,125,180,235,290].map((x,i)=>lamp(x,[62,73,77,73,62][i])).join('');
+const OPEN=[
+ VILLAGE, FAIRY,
+ night+mochi(180,110).replace('translate(180 110)','translate(180 112) scale(2)')+snow,
+ VILLAGE+person(150,140,'#4f7bb5')+person(200,145,'#c96a52')+mochi(180,190),
+ room('#3a2a45','#241a30')+R(120,150,120,16,'#7a5233',4)+`<ellipse cx="180" cy="148" rx="46" ry="8" fill="#e8e3f5"/><g class="vanish">${mochi(180,130)}</g>`,
+ day+house(245,128,80,'#e8d0e0','#5a6fa8')+person(80,132,'#4f7bb5')+person(130,140,'#6b9a6a')+person(180,132,'#c96a52')+R(56,160,18,26,'#8a5a2c',5),
+ night+mochi(180,105)+`<text x="180" y="122" text-anchor="middle" font-size="44" font-weight="700" fill="#3b2400">?</text>`+prints
+];
+const svg=b=>`<svg class="scene" viewBox="0 0 360 220" aria-hidden="true">${b}</svg>`;
+const Q=DATA.questions;
+const app=document.getElementById('app');
+let answers=[], screen='start', cut=0, name='', suspect=0;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function score(a){
+  const s=[0,0,0,0];
+  a.forEach((v,i)=>{const q=Q[i],l=v?q.b:q.a,k=AXES.findIndex(x=>x[0]===l);if(k>=0)s[k]+=q.pt});
+  return {type:AXES.map((x,k)=>s[k]>50?x[0]:x[1]).join(''),s};
+}
+const chunk=a=>a.flatMap(([w,x])=>{const out=[];(x.match(/[^.!?…]+(?:[.!?…]+[’”"']?|$)\s*/g)||[x]).forEach(s=>{const k=out.length-1;if(k>=0&&(out[k]+s).length<=60)out[k]+=s;else out.push(s)});return out.map(s=>[w,s.trim()])});
+let line=0, total=1;
+function dlg(a){
+  const c=chunk(a);total=c.length;line=Math.min(line,total-1);
+  const [w,x]=c[line];
+  return `<button class="dlg" data-act="line" aria-live="polite">${w?`<span class="who">${w}</span>`:''}${portrait((w||'').replace('호두 촌장','호두'),'ava')}<span class="txt">${esc(x)}</span>${line<total-1?`<small>눌러서 다음 ▼ ${line+1}/${total}</small>`:''}</button>`;
+}
+const done=()=>line>=total-1;
+const prev=()=>line?'<button class="plain" data-act="prevline">이전 대사</button>':'';
+/* ---------- 결말 ---------- */
+const ENDING=[
+ [()=>DESK,'','당신이 먹구를 지목하자, 먹구의 귀가 축 늘어졌다.'],
+ [()=>DESK,'먹구','……맞아요. 제가 딸기의 황금 찹쌀떡을 가져갔어요.'],
+ [()=>DESK,'먹구','작년에 황금 찹쌀떡을 받은 토끼는 저였어요.'],
+ [()=>DESK,'먹구','그 맛과 향을 도저히 잊을 수가 없었어요.'],
+ [()=>DESK,'먹구','다시 한 번 차지하고 싶어서 이런 일을 벌였어요. 정말 미안해요.'],
+ [()=>BG[1],'호두 촌장','그래서 딸기의 우체통 앞에 금빛 가루가 떨어져 있었던 게로군!'],
+ [()=>VILLAGE+person(180,135,'#e8697a')+mochi(180,192),'','황금 찹쌀떡은 원래의 주인인 딸기에게 돌아갔다.'],
+ [()=>VILLAGE+person(180,135,'#e8697a')+mochi(180,192),'딸기','제 황금 찹쌀떡을 찾아 주셔서 정말 고마워요!'],
+ [()=>FAIRY,'','그때, 반짝이는 빛과 함께 찹쌀떡 요정이 나타났다.'],
+ [()=>FAIRY,'찹쌀떡 요정','정말 대단하구나! 마침내 황금 찹쌀떡을 되찾았어!'],
+ [()=>FAIRY,'찹쌀떡 요정','이건 사건을 해결해 준 너에게 주는 특별한 선물이야.'],
+ [()=>FAIRY+mochi(180,165),'','요정이 건넨 황금 찹쌀떡은 당신의 손 위에서 반짝이기 시작한다.'],
+ [()=>night+mochi(180,112).replace('translate(180 112)','translate(180 112) scale(2)')+snow,'','찹쌀떡의 색과 향기가 조금씩 달라지더니, 마침내 당신만의 특별한 모습으로 변한다.'],
+ [()=>night+mochi(180,112).replace('translate(180 112)','translate(180 112) scale(2)')+snow,'','당신의 MBTI를 닮은 황금 찹쌀떡이 완성되었다!']
+];
+let flip=[];
+const shuffle=()=>{flip=Q.map(()=>Math.random()<.5)};
+const chap=i=>Math.floor(i/4);
+const bar=n=>`<div class="dots" role="img" aria-label="16문항 중 ${n}번째">${Q.map((_,i)=>`<i class="${i<n-1?'done':i===n-1?'now':''}"></i>`).join('')}</div>`;
+const notes=()=>{const c=Q.slice(0,answers.length).map(q=>q.clue).filter(Boolean);
+  return c.length?`<details><summary>수첩 보기 (단서 ${c.length}개)</summary>${grid(c.map(x=>DATA.book[+x.no-1]))}</details>`:''};
+/* ---------- 단서 그림 ---------- */
+const who=(n,x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${CHAR[n]()}</g>`;
+const dust=a=>a.map(([x,y])=>C(x,y,3.5,'#e0a92e')).join('');
+const mail=(x,y,c)=>R(x-3,y,6,32,'#6a4636')+R(x-20,y-26,40,28,c,9)+R(x-11,y-17,22,4,'#2b2340');
+const waves=(x,y)=>P(`M${x} ${y-8}q8 8 0 16M${x+9} ${y-15}q15 15 0 30`,'','#a8323e',3);
+const CLUE=[
+ mail(55,45,'#e8697a')+C(55,17,7,'#d9324a')+P('M75 24l16-8v26l-16-6Z','#c9505f')+dust([[70,72],[82,78],[92,70],[102,80],[78,66]]),
+ [20,48,76,104].map(x=>R(x-6,24,12,58,'#b9854c',3)).join('')+R(8,38,104,7,'#8a5a2c')+P('M76 30q22 4 6 18t8 28','','#8b4fc4',4),
+ R(0,0,120,90,'#e8f0fa',10)+[[22,70],[38,56],[58,60],[72,42],[92,44],[104,26]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="7" ry="4.5" fill="#8fa0bd" transform="rotate(-35 ${x} ${y})"/>`).join('')+dust([[30,76],[50,48],[80,56],[96,30]]),
+ R(0,0,120,90,'#3a3f70',10)+C(98,18,11,'#fff3c4')+`<g fill="#15132b">${[-7,7].map(d=>`<ellipse cx="${50+d}" cy="22" rx="5" ry="15" transform="rotate(${d} ${50+d} 22)"/>`).join('')}<circle cx="50" cy="44" r="13"/><ellipse cx="50" cy="70" rx="15" ry="18"/></g>`+C(78,66,12,'#f7eedb')+P('M72 54l6 6 6-6','','#f7eedb',4)+who('구름',18,52,.55),
+ R(16,10,88,70,'#8a5a2c',5)+R(22,14,76,62,'#f7eedb',3)+R(30,22,60,32,'#aab4d8')+C(78,31,6,'#fff3c4')+P('M34 54V40l12-9 12 9v14ZM62 54V44l10-7 10 7v10Z','#4a3f66')+P('M30 62h60M30 69h40','','#a58b6a',3),
+ P('M30 20 92 14 84 40 100 62 66 58 52 78 24 66 36 44Z','#f4a9b8')+P('M30 20 92 14 84 40 100 62 66 58 52 78 24 66 36 44Z','none','#c96a7c',2)+C(58,40,15,'#fff')+P('M50 42q8-8 16 0','','#d9b8c0',3),
+ P('M10 82Q35 40 62 55T112 12','','#c9b8a0',14)+dust([[16,74],[28,62],[42,53],[58,54],[72,50],[86,38],[98,24],[108,14]]),
+ P('M60 86V56L22 14M60 56 98 14','','#c9b8a0',13)+dust([[48,44],[34,29],[72,44],[86,29],[60,70]])+detector(60,66).replace('r="17"','r="14"'),
+ who('딸기',28,42,.6)+waves(52,40)+mail(92,48,'#8a6a5a'),
+ [[20,28,34],[84,20,28]].map(([x,y,w])=>P(`M${x-4} ${y+14}l${w/2+4}-18 ${w/2+4} 18Z`,'#a8485c')+R(x,y+14,w,22,'#e8d0e0')).join('')+dust([[54,56],[62,68],[48,72],[70,58],[58,80],[76,74],[40,62]])+P('M46 62a18 14 0 1 0 36 0a18 14 0 1 0-36 0','','#a8323e',2)
+];
+const pic=i=>`<svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" rx="10" fill="#f1e4c8"/>${CLUE[i]}</svg>`;
+const card=b=>`<details class="cc"><summary>${pic(+b.no-1)}<b>${b.no} ${esc(b.title)}</b></summary><p>${esc(b.text)}</p></details>`;
+const grid=list=>`<div class="cgrid">${list.map(card).join('')}</div>`;
+const bookList=()=>grid(DATA.book);
+const next=()=>{const n=answers.length;screen=n===16?'book':n%4===0?'chapter':'q'};
+function render(){
+  const n=answers.length, who=name?esc(name)+' 님':'당신';
+  if(screen==='start'){
+    app.innerHTML=`${svg(VILLAGE+mochi(180,165))}<p class="center gold">12월 18일, 찹쌀떡 축제</p><h1>사라진<br>황금 찹쌀떡</h1>
+    <input id="name" maxlength="10" placeholder="이름 (안 써도 돼요)" aria-label="이름" value="${esc(name)}">
+    <button class="primary" data-act="start">이야기 속으로 들어가기</button>
+    <p class="muted center">총 16문항 · 약 5분</p>`;
+  } else if(screen==='opening'){
+    const all=DATA.intro.flatMap((x,i)=>chunk([['',x]]).map(c=>[i,c[1]])), [sc,x]=all[cut];
+    total=1;
+    app.innerHTML=`<div class="top"><span class="muted">${cut+1} / ${all.length}</span><button class="plain" data-act="skipall">건너뛰기</button></div>${svg(OPEN[sc])}
+    <button class="dlg" data-act="next"><span class="txt">${esc(x)}</span><small>${cut<all.length-1?'눌러서 다음 ▼':'눌러서 조사 시작 ▼'}</small></button>`;
+  } else if(screen==='chapter'){
+    const k=chap(n);
+    app.innerHTML=`<p class="center gold">${k+1}장</p><h1>${esc(DATA.chapters[k])}</h1>${svg(BG[n])}
+    <button class="primary" data-act="go">계속하기</button>`;
+  } else if(screen==='q'){
+    const q=Q[n], box=dlg(q.lines), order=flip[n]?[1,0]:[0,1];
+    app.innerHTML=`${bar(n+1)}<p class="muted">${n+1} / 16 · ${esc(q.title)}</p>${svg(BG[n])}${box}
+    ${done()?`<div class="stack after">${order.map((o,i)=>`<button class="choice" data-pick="${o}"><b>${'AB'[i]}</b><span>${esc(q.choices[o])}</span></button>`).join('')}</div>`:''}${notes()}`;
+  } else if(screen==='after'){
+    const q=Q[n-1], box=q.after.length?dlg(q.after):(total=1,'');
+    app.innerHTML=`${bar(n)}${svg(BG[n-1])}${box}
+    ${done()?`${q.clue?`<div class="clue after"><p class="gold">📖 단서 ${q.clue.no} 발견!</p>${pic(+q.clue.no-1)}<p>${esc(DATA.book[+q.clue.no-1].title)}</p></div>`:''}<button class="primary" data-act="cont">다음</button>`:''}`;
+  } else if(screen==='book'){
+    app.innerHTML=`<p class="center gold">5장</p><h1>${esc(DATA.chapters[4])}</h1><div class="note stack"><span class="seal">10개 수집 완료</span><p class="center">그림을 누르면 설명이 나와요</p>${bookList()}</div>
+    <button class="primary" data-act="final">범인 지목하러 가기</button>`;
+  } else if(screen==='final'){
+    const box=dlg(DATA.final);
+    app.innerHTML=`<p class="center gold">6장</p><h1>${esc(DATA.chapters[5])}</h1>${svg(DESK)}${box}
+    ${done()?`<h2 class="center">황금 찹쌀떡을 가져간 범인은 누구일까?</h2>
+    <div class="pick after">${DATA.suspects.map(p=>`<button class="choice" data-suspect="${p.name}">${portrait(p.name.split(' ')[0],'face')}<b>${p.name}</b><span class="muted">${p.role}</span></button>`).join('')}</div>
+    <details><summary>수첩 다시 보기</summary><div class="stack">${bookList()}</div></details>`:''}`;
+  } else if(screen==='wrong'){
+    const box=dlg([['호두 촌장','음, '+suspect+' 주민은 범인이 아닌 것 같네. 단서를 다시 한 번 살펴보게나.'],['호두 촌장','첫 번째 단서가 누구의 우체통이었는지, 그리고 누가 집에만 있었다고 했는지 떠올려 보게.']]);
+    app.innerHTML=`${svg(DESK)}${box}${done()?'<button class="primary" data-act="retry">다시 지목하기</button>':''}`;
+  } else if(screen==='ending'){
+    const [art,w,x]=ENDING[cut];
+    app.innerHTML=`${svg(art())}<button class="dlg" data-act="end">${w?`<span class="who">${w}</span>`:''}${portrait((w||'').replace('호두 촌장','호두'),'ava')}<span class="txt">${esc(x)}</span><small>${cut<ENDING.length-1?'눌러서 다음 ▼':'나의 찹쌀떡 보기 ▼'}</small></button>`;
+  } else {
+    const {type:ty,s}=score(answers), r=DATA.results[ty];
+    app.innerHTML=`<h1>당신만의 황금 찹쌀떡</h1>
+    <div class="note stack center"><span class="seal">사건 수첩</span><p>${who}의 찹쌀떡은</p>
+    <div class="mochi morph" style="--flavor:${COLORS[ty]};--face:${DARKFACE.includes(ty)?'#33262a':'#fff'}" aria-hidden="true"></div>
+    <p>${ty}</p><h1>${esc(r.name)}</h1><p style="text-align:left">${esc(r.desc)}</p>
+    <h2>나의 선택 비율</h2>${AXES.map((x,k)=>`<div class="axis"><span>${x[2]} ${x[0]}<br>${s[k]}%</span><div class="bar"><i style="width:${s[k]}%"></i></div><span>${x[3]} ${x[1]}<br>${100-s[k]}%</span></div>`).join('')}</div>
+    <button class="plain" data-act="restart">처음부터 다시 하기</button>`;
+  }
+}
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  const act=b.dataset.act;
+  if(act==='line'){if(done())return;line++;render();return}
+  if(act==='prevline'){line--;render();return}
+  line=0;
+  if(b.dataset.pick!==undefined){
+    answers.push(+b.dataset.pick);
+    const q=Q[answers.length-1];
+    if(q.after.length||q.clue)screen='after';else next();
+  } else if(b.dataset.suspect!==undefined){suspect=b.dataset.suspect;cut=0;screen=suspect==='먹구'?'ending':'wrong'}
+  else if(act==='start'){name=document.getElementById('name').value.trim();screen='opening';cut=0;shuffle()}
+  else if(act==='next'){if(cut<DATA.intro.flatMap(x=>chunk([['',x]])).length-1)cut++;else screen='chapter'}
+  else if(act==='end'){if(cut<ENDING.length-1)cut++;else screen='result'}
+  else if(act==='skipall'){screen='chapter'}
+  else if(act==='go'){screen='q'}
+  else if(act==='cont'){next()}
+  else if(act==='final'||act==='retry'){screen='final'; if(act==='retry')line=99}
+  else if(act==='tobook'){screen='book'}
+  else if(act==='restart'){answers=[];screen='start'}
+  else if(act==='back'){if(answers.length){answers.pop();screen='q'}else screen='start'}
+  render(); window.scrollTo(0,0);
+});
+render();
+</script>
+
+</body></html>
